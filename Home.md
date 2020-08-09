@@ -10,7 +10,7 @@ Found a set of supported hardware, and working settings for that hardware? Pleas
 | Description | Settings/Notes | Purchase Link | Documentation | 
 |-------------|----------------|---------------|---------------| 
 | LysonLed P10 Outdoor SMD RGB Led Module 32x16 | Use settings **--led-rows=16 --led-row-addr-type=2 --led-multiplexing=3** | [AliExpress](https://www.aliexpress.com/item/32382300128.html) | N/A | 
-| LysonLed P4 Outdoor 64x32 1/8 Scan Kinglight LED Matrix | HUB75 with ABC row addressing, FM6124 shift registers. Use settings --led-panel-type=FM6126A --led-row-addr-type=3 --led-cols=32 --led-chain=2 --led-multiplexing=2 | [AliExpress](https://www.aliexpress.com/item/32808118928.html) | Directly wired from RPI Zero W, no breakout or level shifter. Thanks to all for clues and work |
+| LysonLed P4 Outdoor 64x32 1/8 Scan Kinglight LED Matrix | HUB75 with ABC row addressing, FM6124 shift registers. Use settings --led-panel-type=FM6126A --led-row-addr-type=3 --led-cols=32 --led-chain=2 --led-multiplexing=2 | [AliExpress](https://www.aliexpress.com/item/32808118928.html) 07-2020| Directly wired from RPI Zero W, no breakout or level shifter. Thanks to all for clues and work |
 
 ### Hats
 
