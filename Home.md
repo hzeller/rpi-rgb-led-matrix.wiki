@@ -11,7 +11,7 @@ Found a set of supported hardware, and working settings for that hardware? Pleas
 |-------------|----------------|---------------|---------------| 
 | LysonLed P10 Outdoor SMD RGB Led Module 32x16 | Use settings **--led-rows=16 --led-row-addr-type=2 --led-multiplexing=3** | [AliExpress](https://www.aliexpress.com/item/32382300128.html) | N/A | 
 | LysonLed P4 Outdoor 64x32 1/8 Scan Kinglight LED Matrix | HUB75 with ABC row addressing, FM6124 shift registers. Use settings --led-panel-type=FM6126A --led-row-addr-type=3 --led-cols=32 --led-chain=2 --led-multiplexing=2 | [AliExpress](https://www.aliexpress.com/item/32808118928.html) 07-2020| Directly wired from RPI Zero W, no breakout or level shifter. Thanks to hzeller et al for clues and contributions and work |
-| Waveshare 64x64 4096 Pixels RGB Full-Color LED Matrix Panel | All default | [Amazon](https://www.amazon.com/dp/B0B3F7WKJ1?ref=ppx_yo2ov_dt_b_product_details&th=1) 11-2022| Directly wired from PI3, sometimes barely noticeable flicker shows not even sure it's due to voltage |
+| Waveshare 64x64 4096 Pixels RGB Full-Color LED Matrix Panel | `--led-rows=64 --led-cols=64 --led-brightness=50 --led-pixel-mapper="Mirror:V;Mirror:H"` | [Amazon](https://www.amazon.com/dp/B0B3F7WKJ1?ref=ppx_yo2ov_dt_b_product_details&th=1) 11-2022| Directly wired from PI3, sometimes barely noticeable flicker shows not even sure it's due to voltage |
 
 ### Hats
 
